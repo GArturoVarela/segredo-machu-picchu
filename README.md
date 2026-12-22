@@ -10,6 +10,9 @@ Jogo educativo de História, em pixel art, ambientado em Machu Picchu por volta 
 
 **Jogar:** <https://garturovarela.github.io/segredo-machu-picchu/>
 
+> ### 🎮 Faço jogos sob encomenda
+> Entre em contato: **(28) 99920-2418**
+
 ## Missão
 
 > Quem vivia em Machu Picchu, e como era a vida lá?
@@ -44,7 +47,7 @@ O jogo funciona em qualquer navegador atual, sem instalação e sem cadastro. Ta
   - Diego Delso, fotografia de 2015, sob licença [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br).
 - As pessoas do jogo são fictícias. Os fatos históricos se baseiam em estudos sobre Machu Picchu e o Império Inca; onde os historiadores discutem ou não têm certeza (por exemplo, a função da Intihuatana, a organização do trabalho e o motivo do abandono), o jogo diz isso.
 
-**Contato:** a.varela.2015@hotmail.com · Instagram [@arturo.varela06](https://www.instagram.com/arturo.varela06/)
+**Contato:** a.varela.2015@hotmail.com · Instagram [@arturo.varela06](https://www.instagram.com/arturo.varela06/) · Telefone (28) 99920-2418
 
 ## Outros jogos da série
 
