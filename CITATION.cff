@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Se usar este jogo em aulas, pesquisas ou publicações, cite-o como indicado abaixo."
+title: "O Segredo de Machu Picchu"
+type: software
+version: "1.0"
+date-released: 2026-12-22
+authors:
+  - given-names: Arturo
+    family-names: Varela
+    affiliation: "Universidade do Estado de Minas Gerais (UEMG), Unidade Ubá"
+abstract: >-
+  Jogo educativo de História, em pixel art, ambientado em Machu Picchu por
+  volta de 1500. O jogador explora a cidadela, os terraços, o setor sagrado
+  e uma casa inca e reúne sete fontes para responder quem vivia ali e como
+  era a vida, abordando a agricultura em terraços, a engenharia da pedra e
+  da água, a marcação do tempo, os quipus, a origem diversa dos moradores e
+  o trabalho devido ao Estado inca.
+keywords:
+  - ensino de História
+  - jogo educativo
+  - Machu Picchu
+  - Império Inca
+  - civilizações antigas
+  - Ensino Fundamental
+license: CC-BY-NC-4.0
+url: "https://garturovarela.github.io/segredo-machu-picchu/"
+repository-code: "https://github.com/GArturoVarela/segredo-machu-picchu"
